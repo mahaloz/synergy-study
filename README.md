@@ -9,4 +9,11 @@ If you are only looking for the LLM tool (and decompiler instrumentation), you c
 - challenges: the two CTF challenges (and their code) found in our study
 
 ## Cite
-TODO
+```bibtex
+@inproceedings{basque2026decompiling,
+  title={Decompiling the Synergy: An Empirical Study of Human-LLM Teaming in Software Reverse Engineering.},
+  author={Basque, Zion Leonahenahe and Doria, Samuele and Soneji, Ananta and Gibbs, Wil and Doup{\'e}, Adam and Shoshitaishvili, Yan and Losiouk, Eleonora and Wang, Ruoyu and Aonzo, Simone and others},
+  booktitle={NDSS},
+  year={2026}
+}
+```
